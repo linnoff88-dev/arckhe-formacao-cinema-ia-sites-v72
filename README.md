@@ -1,8 +1,8 @@
 # Sites cARCKHêtogrêÂ¡ficos: o vêÂ­deo vira pêÂ¡gina
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -19,6 +19,6 @@ ConteêÂºdo em `conteudo/<lang>/`; `python3 gerar.py [--lang en|es]` monta o
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
