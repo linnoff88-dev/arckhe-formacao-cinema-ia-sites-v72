@@ -36,4 +36,4 @@ until U=$(cat url.txt) && [ -n "$U" ] && curl -s -o /dev/null "$U"; do sleep 0.3
 node scripts/verificar.mjs "$U"; kill $S
 ```
 
-Curso: https://linnoff88-dev.github.io/ · página do kit no ar: https://linnoff88-dev.github.io/ · conteúdo aberto e gratuito do ARCKHÉ AI.
+Curso: https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/ · página do kit no ar: https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/ · conteúdo aberto e gratuito do ARCKHÉ AI.

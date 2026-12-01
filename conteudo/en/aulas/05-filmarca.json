@@ -109,7 +109,7 @@
     "abas": [
      {
       "rot": "Captured output (10/19/2026)",
-      "html": "<pre>  lendo http://127.0.0.1:&lt;porta&gt;/\n  marca: Aurora 35 · cores #0c0c10 #f3efe7 #e2a23b #e2a23b #0b0b0d · fontes Georgia / system-ui · logo assets/logo.svg\ndna: 0\nfonts\nlogo.svg\nprint-1.png\nprint-2.png\nprint-3.png\nprint-celular.png\nprint-topo.png</pre><p>Note the primary color: <code>#e2a23b</code> is the yellow of the motion switch (Parado / Ligado), not the brand's accent. The DNA reads what shows on screen. Check marca.json before you generate, and fix by hand whatever is wrong.</p>"
+      "html": "<pre>  lendo http://127.0.0.1:&lt;porta&gt;/\n  marca: Aurora 35 · cores #0a0a14 #f3efe7 #e2a23b #e2a23b #0b0b0d · fontes Georgia / system-ui · logo assets/logo.svg\ndna: 0\nfonts\nlogo.svg\nprint-1.png\nprint-2.png\nprint-3.png\nprint-celular.png\nprint-topo.png</pre><p>Note the primary color: <code>#e2a23b</code> is the yellow of the motion switch (Parado / Ligado), not the brand's accent. The DNA reads what shows on screen. Check marca.json before you generate, and fix by hand whatever is wrong.</p>"
      }
     ]
    }
@@ -264,12 +264,12 @@
    "links": [
     {
      "t": "filmarca: usage guide and the ARCKHÉ AI film made with it",
-     "href": "https://linnoff88-dev.github.io/
+     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/
      "icone": "video"
     },
     {
      "t": "Course 3 of the program: HyperFrames inside out",
-     "href": "https://linnoff88-dev.github.io/
+     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/
      "icone": "seta"
     },
     {

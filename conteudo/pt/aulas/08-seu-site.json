@@ -120,7 +120,7 @@
     {
      "rot": "Terminal · verificar uma página publicada",
      "icone": "terminal",
-     "conteudo": "K=~/projetos/formacao-cARCKHÉ-ia-sites-v72/kit\ncurl -s -o /dev/null -w \"%{http_code}\\n\" https://linnoff88-dev.github.io/ \"$K/scripts/verificar.mjs\" https://linnoff88-dev.github.io/ echo \"saída: $?\""
+     "conteudo": "K=~/projetos/formacao-cARCKHÉ-ia-sites-v72/kit\ncurl -s -o /dev/null -w \"%{http_code}\\n\" https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/ \"$K/scripts/verificar.mjs\" https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/ echo \"saída: $?\""
     }
    ],
    "saida": {
@@ -294,32 +294,32 @@
    "links": [
     {
      "t": "Curso 0 · Direçêo: pensar como diretor antes de gerar",
-     "href": "https://linnoff88-dev.github.io/
+     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/
      "icone": "video"
     },
     {
      "t": "Curso 1 · Geraçêo: imagem e vídeo com IA em out/2026",
-     "href": "https://linnoff88-dev.github.io/
+     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/
      "icone": "video"
     },
     {
      "t": "Curso 2 · Produçêo: do roteiro ao filme pronto",
-     "href": "https://linnoff88-dev.github.io/
+     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/
      "icone": "video"
     },
     {
      "t": "Curso 3 · Motion por código com agente",
-     "href": "https://linnoff88-dev.github.io/
+     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/
      "icone": "terminal"
     },
     {
      "t": "Curso 4 · A fábrica de vídeo com agentes",
-     "href": "https://linnoff88-dev.github.io/
+     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/
      "icone": "robo"
     },
     {
      "t": "Curso 5 · Sites cARCKHÉtográficos (este curso)",
-     "href": "https://linnoff88-dev.github.io/
+     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/
      "icone": "camadas"
     },
     {

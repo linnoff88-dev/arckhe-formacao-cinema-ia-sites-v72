@@ -41,7 +41,7 @@
   (VERT ? manifesto(base + '-v').catch(function () { VERT = false; return manifesto(base); }) : manifesto(base)).then(function (m) {
     filme = MotionEngine.Scrub({
       canvas: document.getElementById('tela'), driver: secao, count: m.count, fps: m.fps || 24, dpr: 1,
-      maxCrop: VERT ? 0.8 : 0.22, bg: '#0c0c10',
+      maxCrop: VERT ? 0.8 : 0.22, bg: '#0a0a14',
       frozen: parado,
       src: function (i) { return m.dir + '/f_' + String(i + 1).padStart(4, '0') + '.jpg'; },
       onProgress: function (p) { batidasEm(p); },

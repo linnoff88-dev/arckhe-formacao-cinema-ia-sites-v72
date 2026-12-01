@@ -91,7 +91,7 @@
     {
      "rot": "Fragmento · kit/site/site.js",
      "icone": "arquivo",
-     "conteudo": "    filme = MotionEngine.Scrub({\n      canvas: document.getElementById('tela'), driver: secao, count: m.count, fps: m.fps || 24, dpr: 1,\n      maxCrop: VERT ? 0.8 : 0.22, bg: '#0c0c10',\n      frozen: parado,\n      src: function (i) { return m.dir + '/f_' + String(i + 1).padStart(4, '0') + '.jpg'; },"
+     "conteudo": "    filme = MotionEngine.Scrub({\n      canvas: document.getElementById('tela'), driver: secao, count: m.count, fps: m.fps || 24, dpr: 1,\n      maxCrop: VERT ? 0.8 : 0.22, bg: '#0a0a14',\n      frozen: parado,\n      src: function (i) { return m.dir + '/f_' + String(i + 1).padStart(4, '0') + '.jpg'; },"
     },
     {
      "rot": "Terminal · error común: página sin el contrato",
@@ -300,7 +300,7 @@
    "links": [
     {
      "t": "scroll-film-studio: guía de uso",
-     "href": "https://linnoff88-dev.github.io/
+     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/
      "icone": "robo"
     },
     {

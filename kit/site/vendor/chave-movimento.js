@@ -16,7 +16,7 @@
 (function () {
   const MODOS = ['off', 'on', 'xray'];
   const ROTULO = { off: 'Parado', on: 'Ligado', xray: 'Raio-X' };
-  const COR_CODIGO = '#7cc4ff', COR_IA = '#E2A23B';
+  const COR_CODIGO = '#7cc4ff', COR_IA = '#6C67BD';
   const ouvintes = [];
   let modo = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'off' : 'on';
   try { const q = new URLSearchParams(location.search).get('motion'); if (MODOS.includes(q)) modo = q; } catch (e) {}

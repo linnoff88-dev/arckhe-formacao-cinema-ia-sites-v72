@@ -1,24 +1,13 @@
-# Sites cARCKHêtogrêÂ¡ficos: o vêÂ­deo vira pêÂ¡gina
+[![arckhe-formacao-cinema-ia-sites-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-sites-v72/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# Sites carckhetográficos: o vídeo vira página
 
+Curso 5 de 6 da **Formação Carckhe com IA** do ARCKHÉ AI (conteúdo aberto e gratuito), no formato ARCKHÉ AI Learning v7.2, em português, inglês e espanhol.
 
-Curso 5 de 6 da **FormaêÂ§êÂ£o CARCKHê com IA** do ARCKHê AI (conteêÂºdo aberto e gratuito), no formato ARCKHê Learning v7.2, em portuguêÂªs, inglêÂªs e espanhol.
+- Curso: https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/formacao-carckhe-ia-sites-v72/ (EN: `/en/`, ES: `/es/`)
+- Kit testado (página de exemplo, scripts de conferência, blocos e saídas capturadas): [`kit/`](kit/README.md)
+- Página do kit no ar: https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/formacao-carckhe-ia-sites-v72/kit/site/
 
-- Curso: https://linnoff88-dev.github.io/ (EN: `/en/`, ES: `/es/`)
-- Kit testado (pêÂ¡gina de exemplo, scripts de conferêÂªncia, blocos e saêÂ­das capturadas): [`kit/`](kit/README.md)
-- PêÂ¡gina do kit no ar: https://linnoff88-dev.github.io/
+Oito aulas: quando o filme vale o peso · do vídeo aos quadros · rolagem e a skill scroll-film-studio · Three.js sem travar · filme da marca com o filmarca · fundo vivo com o site-movimento · celular e reduzir movimento · sua página publicada.
 
-Oito aulas: quando o filme vale o peso êÂ· do vêÂ­deo aos quadros êÂ· rolagem e a skill scroll-film-studio êÂ· Three.js sem travar êÂ· filme da marca com o filmarca êÂ· fundo vivo com o site-movimento êÂ· celular e reduzir movimento êÂ· sua pêÂ¡gina publicada.
-
-ConteêÂºdo em `conteudo/<lang>/`; `python3 gerar.py [--lang en|es]` monta o HTML e `python3 validar.py` confere.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Conteúdo em `conteudo/<lang>/`; `python3 gerar.py [--lang en|es]` monta o HTML e `python3 validar.py` confere.

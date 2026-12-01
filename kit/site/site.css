@@ -1,5 +1,5 @@
 /* Página de exemplo do kit: preto dominante, texto claro, amarelo só em detalhe. */
-:root { --fundo: #0c0c10; --tinta: #f3efe7; --suave: #a9a39a; --acento: #E9B949; --linha: rgba(243,239,231,.14); }
+:root { --fundo: #0a0a14; --tinta: #f3efe7; --suave: #a9a39a; --acento: #6C67BD; --linha: rgba(243,239,231,.14); }
 * { box-sizing: border-box; margin: 0; }
 html { background: var(--fundo); color: var(--tinta); font: 400 17px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
 body { overflow-x: hidden; }

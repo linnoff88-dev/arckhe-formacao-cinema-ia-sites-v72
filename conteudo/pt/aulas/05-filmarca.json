@@ -109,7 +109,7 @@
     "abas": [
      {
       "rot": "Saída capturada (19/10/2026)",
-      "html": "<pre>  lendo http://127.0.0.1:&lt;porta&gt;/\n  marca: Aurora 35 · cores #0c0c10 #f3efe7 #e2a23b #e2a23b #0b0b0d · fontes Georgia / system-ui · logo assets/logo.svg\ndna: 0\nfonts\nlogo.svg\nprint-1.png\nprint-2.png\nprint-3.png\nprint-celular.png\nprint-topo.png</pre><p>Repare na cor primária: <code>#e2a23b</code> é o amarelo da chave de movimento (Parado / Ligado), nêo o detalhe da marca. O DNA lê o que aparece na tela. Confira o marca.json antes de gerar e corrija à mêo o que estiver errado.</p>"
+      "html": "<pre>  lendo http://127.0.0.1:&lt;porta&gt;/\n  marca: Aurora 35 · cores #0a0a14 #f3efe7 #e2a23b #e2a23b #0b0b0d · fontes Georgia / system-ui · logo assets/logo.svg\ndna: 0\nfonts\nlogo.svg\nprint-1.png\nprint-2.png\nprint-3.png\nprint-celular.png\nprint-topo.png</pre><p>Repare na cor primária: <code>#e2a23b</code> é o amarelo da chave de movimento (Parado / Ligado), nêo o detalhe da marca. O DNA lê o que aparece na tela. Confira o marca.json antes de gerar e corrija à mêo o que estiver errado.</p>"
      }
     ]
    }
@@ -264,12 +264,12 @@
    "links": [
     {
      "t": "filmarca: guia de uso e o filme do ARCKHÉ AI feito por ele",
-     "href": "https://linnoff88-dev.github.io/
+     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/
      "icone": "video"
     },
     {
      "t": "Curso 3 da formaçêo: HyperFrames por dentro",
-     "href": "https://linnoff88-dev.github.io/
+     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/
      "icone": "seta"
     },
     {
