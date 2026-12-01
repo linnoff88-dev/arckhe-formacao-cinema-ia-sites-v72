@@ -120,7 +120,7 @@
     {
      "rot": "Terminal · verificar una página publicada",
      "icone": "terminal",
-     "conteudo": "K=~/projetos/formacao-cARCKHÉ-ia-sites-v72/kit\ncurl -s -o /dev/null -w \"%{http_code}\\n\" https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/ \"$K/scripts/verificar.mjs\" https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/ echo \"saída: $?\""
+     "conteudo": "K=~/projetos/formacao-cARCKHÉ-ia-sites-v72/kit\ncurl -s -o /dev/null -w \"%{http_code}\\n\" https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/arckhe-formacao-carckhe-ia-sites-v72/ \"$K/scripts/verificar.mjs\" https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/arckhe-formacao-carckhe-ia-sites-v72/ echo \"saída: $?\""
     }
    ],
    "saida": {
@@ -294,32 +294,32 @@
    "links": [
     {
      "t": "Curso 0 · Dirección: piensa como director antes de generar",
-     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/
+     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/arckhe-formacao-carckhe-ia-sites-v72/
      "icone": "video"
     },
     {
      "t": "Curso 1 · Generación: imagen y video con IA en oct/2026",
-     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/
+     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/arckhe-formacao-carckhe-ia-sites-v72/
      "icone": "video"
     },
     {
      "t": "Curso 2 · Producción: del guion a la película terminada",
-     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/
+     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/arckhe-formacao-carckhe-ia-sites-v72/
      "icone": "video"
     },
     {
      "t": "Curso 3 · Motion por código con agente",
-     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/
+     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/arckhe-formacao-carckhe-ia-sites-v72/
      "icone": "terminal"
     },
     {
      "t": "Curso 4 · La fábrica de video con agentes",
-     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/
+     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/arckhe-formacao-carckhe-ia-sites-v72/
      "icone": "robo"
     },
     {
      "t": "Curso 5 · Sitios cARCKHÉtográficos (este curso)",
-     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/
+     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/arckhe-formacao-carckhe-ia-sites-v72/
      "icone": "camadas"
     },
     {
