@@ -3,7 +3,7 @@
 Página de produto fictícia (a lente **Aurora 35**) com filme na rolagem, uma cena Three.js e os scripts que conferem tudo por comando. Nada aqui chama modelo, API ou gerador de vídeo: os clipes de ensaio saem de uma foto com `ffmpeg`. Versões fixadas em 19/10/2026.
 
 ```bash
-cd ~/projetos && git clone https://github.com/linnoff88-dev/formacao-cARCKHÉ-ia-sites-v72
+cd ~/projetos && git clone https://github.com/linnoff88-dev/arckhe-formacao-cinema-ia-sites-v72
 cd formacao-cARCKHÉ-ia-sites-v72/kit
 npm ci && npx playwright install chromium     # Playwright 1.64.0, three 0.186.1
 bash scripts/portao.sh site                   # PORTêO: 4/4 OK
@@ -36,4 +36,4 @@ until U=$(cat url.txt) && [ -n "$U" ] && curl -s -o /dev/null "$U"; do sleep 0.3
 node scripts/verificar.mjs "$U"; kill $S
 ```
 
-Curso: https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/arckhe-formacao-carckhe-ia-sites-v72/ · página do kit no ar: https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/arckhe-formacao-carckhe-ia-sites-v72/ · conteúdo aberto e gratuito do ARCKHÉ AI.
+Curso: https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-sites-v72/arckhe-formacao-cinema-ia-sites-v72/ · página do kit no ar: https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-sites-v72/arckhe-formacao-cinema-ia-sites-v72/ · conteúdo aberto e gratuito do ARCKHÉ AI.
