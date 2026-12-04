@@ -1,8 +1,8 @@
 {
-  "id": "formacao-cARCKHÉ-ia-sites-v72",
+  "id": "formacao-cinema-ia-sites-v72",
   "lang": "es",
-  "url": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/arckhe-formacao-carckhe-ia-sites-v72/
-  "nome": "Sitios cARCKHÉtográficos",
+  "url": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-sites-v72/arckhe-formacao-cinema-ia-sites-v72/
+  "nome": "Sitios cinematográficos",
   "sub": "Formación Cine con IA · curso 5",
   "volta": {
     "t": "Área Vídeos de ARCKHÉ",
@@ -19,12 +19,12 @@
   "videos": {},
   "inicio": {
     "kicker": "Formación Cine con IA · curso 5 de 6 · 8 clases",
-    "titulo": "Sitios cARCKHÉtográficos: el video se vuelve página, y la página abre rápido",
+    "titulo": "Sitios cinematográficos: el video se vuelve página, y la página abre rápido",
     "lead": "Un clip se vuelve cuadros, el scroll elige el cuadro y la página parece una película. Aquí lo armas con un agente, mides el peso, agregas profundidad con Three.js, haces la película de la marca a partir del sitio, encadenas clips sin corte y lo revisas en el celular y con reducir movimiento. Todo local, sin gastar crédito.",
     "cta": "Empezar por la clase 1",
     "cta2": {
       "t": "Ver el curso anterior (La fábrica)",
-      "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/arckhe-formacao-carckhe-ia-sites-v72/
+      "href": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-sites-v72/arckhe-formacao-cinema-ia-sites-v72/
     },
     "capa_alt": "Mesa de edición oscura con un monitor de código, otro con una página web abierta en un paisaje con niebla y un celular de pie mostrando la misma página.",
     "numeros": [
@@ -73,7 +73,7 @@
           "2 · Producción: del guion a la película",
           "3 · Motion por código con agente",
           "4 · La fábrica de video con agentes",
-          "5 · Sitios cARCKHÉtográficos (este curso)"
+          "5 · Sitios cinematográficos (este curso)"
         ]
       }
     ]

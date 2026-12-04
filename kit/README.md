@@ -1,10 +1,10 @@
-# Kit — Sites cARCKHÉtográficos (Formação CARCKHÉ com IA, curso 5 de 6)
+# Kit — Sites cinematográficos (Formação Cinema com IA, curso 5 de 6)
 
 Página de produto fictícia (a lente **Aurora 35**) com filme na rolagem, uma cena Three.js e os scripts que conferem tudo por comando. Nada aqui chama modelo, API ou gerador de vídeo: os clipes de ensaio saem de uma foto com `ffmpeg`. Versões fixadas em 19/10/2026.
 
 ```bash
 cd ~/projetos && git clone https://github.com/linnoff88-dev/arckhe-formacao-cinema-ia-sites-v72
-cd formacao-cARCKHÉ-ia-sites-v72/kit
+cd formacao-cinema-ia-sites-v72/kit
 npm ci && npx playwright install chromium     # Playwright 1.64.0, three 0.186.1
 bash scripts/portao.sh site                   # PORTÃO: 4/4 OK
 ```

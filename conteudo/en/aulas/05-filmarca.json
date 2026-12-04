@@ -101,7 +101,7 @@
     {
      "rot": "Terminal · DNA of the kit's site",
      "icone": "terminal",
-     "conteudo": "K=~/projetos/formacao-cARCKHÉ-ia-sites-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-sites/a5; cd \"$E/filmarca\"\nnode \"$K/scripts/servir.mjs\" \"$K/site\" > \"$E/url.txt\" & S=$!\nuntil U=$(cat \"$E/url.txt\") && [ -n \"$U\" ] && curl -s -o /dev/null \"$U\"; do sleep 0.3; done\nnode bin/filmarca.mjs dna \"$U\" --out \"$E/filme\"; echo \"dna: $?\"\nkill $S\nls \"$E/filme/assets\""
+     "conteudo": "K=~/projetos/formacao-cinema-ia-sites-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-sites/a5; cd \"$E/filmarca\"\nnode \"$K/scripts/servir.mjs\" \"$K/site\" > \"$E/url.txt\" & S=$!\nuntil U=$(cat \"$E/url.txt\") && [ -n \"$U\" ] && curl -s -o /dev/null \"$U\"; do sleep 0.3; done\nnode bin/filmarca.mjs dna \"$U\" --out \"$E/filme\"; echo \"dna: $?\"\nkill $S\nls \"$E/filme/assets\""
     }
    ],
    "saida": {
@@ -122,7 +122,7 @@
     {
      "rot": "Terminal · template scenes, render, and check",
      "icone": "terminal",
-     "conteudo": "K=~/projetos/formacao-cARCKHÉ-ia-sites-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-sites/a5; cd \"$E/filmarca\"\nexport HYPERFRAMES_NO_TELEMETRY=1\ncp \"$K/filmarca/roteiro.json\" \"$E/filme/\"\nnode \"$K/scripts/cenas-modelo.mjs\" . \"$E/filme\"\nnode bin/filmarca.mjs render \"$E/filme\" --formatos 16x9 --rascunho; echo \"render: $?\"\npython3 \"$K/scripts/conferir-video.py\" \"$E/filme/renders/aurora-35-pt-16x9.mp4\" 17.5 1920x1080; echo \"saída: $?\""
+     "conteudo": "K=~/projetos/formacao-cinema-ia-sites-v72/kit\nE=${TMPDIR:-/tmp}/ensaio-sites/a5; cd \"$E/filmarca\"\nexport HYPERFRAMES_NO_TELEMETRY=1\ncp \"$K/filmarca/roteiro.json\" \"$E/filme/\"\nnode \"$K/scripts/cenas-modelo.mjs\" . \"$E/filme\"\nnode bin/filmarca.mjs render \"$E/filme\" --formatos 16x9 --rascunho; echo \"render: $?\"\npython3 \"$K/scripts/conferir-video.py\" \"$E/filme/renders/aurora-35-pt-16x9.mp4\" 17.5 1920x1080; echo \"saída: $?\""
     },
     {
      "rot": "File · kit/filmarca/roteiro.json",
@@ -264,12 +264,12 @@
    "links": [
     {
      "t": "filmarca: usage guide and the ARCKHÉ AI film made with it",
-     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/arckhe-formacao-carckhe-ia-sites-v72/
+     "href": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-sites-v72/arckhe-formacao-cinema-ia-sites-v72/
      "icone": "video"
     },
     {
      "t": "Course 3 of the program: HyperFrames inside out",
-     "href": "https://linnoff88-dev.github.io/arckhe-formacao-carckhe-ia-sites-v72/arckhe-formacao-carckhe-ia-sites-v72/
+     "href": "https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-sites-v72/arckhe-formacao-cinema-ia-sites-v72/
      "icone": "seta"
     },
     {

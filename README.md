@@ -1,12 +1,12 @@
 [![arckhe-formacao-cinema-ia-sites-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-sites-v72/)
 
-# Sites carckhetográficos: o vídeo vira página
+# Sites cinematográficos: o vídeo vira página
 
-Curso 5 de 6 da **Formação Carckhe com IA** do ARCKHÉ AI (conteúdo aberto e gratuito), no formato ARCKHÉ AI Learning v7.2, em português, inglês e espanhol.
+Curso 5 de 6 da **Formação Cinema com IA** do ARCKHÉ AI (conteúdo aberto e gratuito), no formato ARCKHÉ AI Learning v7.2, em português, inglês e espanhol.
 
-- Curso: https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-sites-v72/formacao-carckhe-ia-sites-v72/ (EN: `/en/`, ES: `/es/`)
+- Curso: https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-sites-v72/formacao-cinema-ia-sites-v72/ (EN: `/en/`, ES: `/es/`)
 - Kit testado (página de exemplo, scripts de conferência, blocos e saídas capturadas): [`kit/`](kit/README.md)
-- Página do kit no ar: https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-sites-v72/formacao-carckhe-ia-sites-v72/kit/site/
+- Página do kit no ar: https://linnoff88-dev.github.io/arckhe-formacao-cinema-ia-sites-v72/formacao-cinema-ia-sites-v72/kit/site/
 
 Oito aulas: quando o filme vale o peso · do vídeo aos quadros · rolagem e a skill scroll-film-studio · Three.js sem travar · filme da marca com o filmarca · fundo vivo com o site-movimento · celular e reduzir movimento · sua página publicada.
 
